@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>FallGuard | AI Detection</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <div>
+            <h1>FallGuard</h1>
+            <p>AI Human Fall Detection System</p>
+        </div>
+
+        <span class="badge">LOCAL WIFI</span>
+    </header>
+
+    <section class="main-status">
+
+        <p class="small-title">SYSTEM STATUS</p>
+
+        <h2 id="systemStatus">CONNECTING...</h2>
+
+        <p id="lastEvent">Waiting for system...</p>
+
+    </section>
+
+    <section class="cards">
+
+        <div class="card">
+            <div class="card-icon">📷</div>
+            <h3>Camera</h3>
+            <h2 id="cameraStatus">--</h2>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>ESP32</h3>
+            <h2 id="espStatus">--</h2>
+        </div>
+
+    </section>
+
+    <section class="alert-box" id="alertBox">
+
+        <h2>🚨 Fall Detection Alert</h2>
+
+        <p id="alertText">No fall detected</p>
+
+    </section>
+
+    <section class="history">
+
+        <h2>Event History</h2>
+
+        <div id="eventList">
+            <p class="empty">No events yet</p>
+        </div>
+
+    </section>
+
+    <footer>
+        ESP32 AI Human Fall Detection
+        <br>
+        Local Network Dashboard
+    </footer>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
